@@ -33,7 +33,9 @@ public final class DiamondMenuScreen extends Screen {
     }
 
     private void rebuildButtons() {
-        clearChildren();
+        buttons.clear();
+        children.clear();
+
         int sideX = panelX + 18;
         int contentX = panelX + 180;
         int top = panelY + 92;

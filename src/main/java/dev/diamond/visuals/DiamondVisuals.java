@@ -13,6 +13,9 @@ public final class DiamondVisuals implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        VisualOptions.load();
+        HudOverlay.register();
+
         openMenuKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
                 "key.diamond_visuals.open_menu",
                 InputUtil.Type.KEYSYM,
